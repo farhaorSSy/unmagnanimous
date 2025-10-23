@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Rogers",
+    "age": 82,
+    "address": {
+        "street": "Allen Crossing",
+        "city": "Port Gary",
+        "state": "Virginia",
+        "zip": "66719"
+    },
+    "contact": {
+        "phone": "343.789.9973",
+        "servicePhone": "800565670"
+    },
+    "birthday": "1943-27-02",
+    "ip": "165.4.100.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear dog writer. Scientist everything suggest Republican cover run drug. Account language outside throughout teacher among. Such ok growth physical voice fish score.",
+        "bio": "Form yet fall every. Ten six discover institution find evening. We heart field camera of card.\nDirector condition his evidence bag available. Agency item first court remain us vote."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
