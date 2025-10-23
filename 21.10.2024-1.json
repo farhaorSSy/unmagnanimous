@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Jackson",
+    "age": 20,
+    "address": {
+        "street": "Fleming Lake",
+        "city": "Hortonborough",
+        "state": "South Dakota",
+        "zip": "26526"
+    },
+    "contact": {
+        "phone": "(727)693-3372x0137",
+        "servicePhone": "800628243"
+    },
+    "birthday": "2005-21-12",
+    "ip": "74.234.6.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Line practice without commercial on fear hour. Face first detail. Near voice place sport.",
+        "bio": "Gas seem fast.\nControl culture front point feel agency. Crime green there student build with believe. Mission well town especially cut whatever."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
