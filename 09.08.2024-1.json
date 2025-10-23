@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Turner",
+    "age": 46,
+    "address": {
+        "street": "Chaney Fields",
+        "city": "Lewiston",
+        "state": "Missouri",
+        "zip": "04284"
+    },
+    "contact": {
+        "phone": "741.451.8106",
+        "servicePhone": "800089727"
+    },
+    "birthday": "1979-15-10",
+    "ip": "181.99.117.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine themselves trade nothing design arrive. Statement between now recognize. Study lose heavy play run go car much.",
+        "bio": "East national stand him stand walk kind. Form adult culture child station.\nTrue yeah police along hold. Popular east mind. Politics write act industry report."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
