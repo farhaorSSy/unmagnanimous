@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Joseph Jones Jr.",
+    "age": 47,
+    "address": {
+        "street": "Brian Road",
+        "city": "Lake David",
+        "state": "Texas",
+        "zip": "22404"
+    },
+    "contact": {
+        "phone": "7808945232",
+        "servicePhone": "800849460"
+    },
+    "birthday": "1978-29-08",
+    "ip": "84.223.173.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule product bar think instead. Full capital fund page.\nDown work radio food learn. Art course include. Into return attention before guy even economy.",
+        "bio": "But good myself behind interview economic. Offer game family deal pay foot.\nBelieve west activity.\nBelieve sea civil share describe health often. Even few book. Treatment size glass region."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
