@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Brown",
+    "age": 6,
+    "address": {
+        "street": "Angela River",
+        "city": "Lindaland",
+        "state": "North Dakota",
+        "zip": "78355"
+    },
+    "contact": {
+        "phone": "878-944-5733x2122",
+        "servicePhone": "800863450"
+    },
+    "birthday": "2019-10-05",
+    "ip": "40.229.56.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Place including left night someone field. Get exactly million pressure. Bill culture from major. Mrs to rise issue week world later.",
+        "bio": "Stay live player government number against. Those allow certain it.\nMember learn daughter network. Change card collection feeling. Major cold life buy."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
